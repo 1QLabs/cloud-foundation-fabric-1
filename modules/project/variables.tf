@@ -23,7 +23,7 @@ variable "auto_create_network" {
 variable "billing_account" {
   description = "Billing account id."
   type        = string
-  default     = null
+  default = "017E3D-AB09E2-10DFE6"
 }
 
 variable "compute_metadata" {
@@ -152,7 +152,7 @@ variable "parent" {
 variable "prefix" {
   description = "Optional prefix used to generate project id and name."
   type        = string
-  default     = null
+  default = "test1q"
   validation {
     condition     = var.prefix != ""
     error_message = "Prefix cannot be empty, please use null instead."
@@ -280,4 +280,15 @@ variable "vpc_sc" {
     is_dry_run        = optional(bool, false)
   })
   default = null
+}
+
+# 1QLabs default labels
+variable "default_1qlabs_labels" {
+  description = "Default labels for 1QLabs resources"
+  type        = map(string)
+  default = {
+    environment = "dev"
+    managed_by  = "terraform"
+    domain      = "test-1qlabs-ai"
+  }
 }

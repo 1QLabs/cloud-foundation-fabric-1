@@ -109,7 +109,7 @@ variable "labels" {
 variable "location" {
   description = "Dataset location."
   type        = string
-  default     = "EU"
+  default = "australia-southeast1"
 }
 
 variable "materialized_views" {

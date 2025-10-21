@@ -162,3 +162,10 @@ variable "tag_bindings" {
   type        = map(string)
   default     = null
 }
+
+# 1QLabs default organization
+variable "default_org_id" {
+  description = "Default organization ID for 1QLabs"
+  type        = string
+  default     = "organizations/897594266095"
+}

@@ -174,7 +174,7 @@ variable "lifecycle_rules" {
 variable "location" {
   description = "Bucket location."
   type        = string
-  default     = null
+  default = "australia-southeast1"
   validation {
     condition     = ((var.bucket_create == true) == (var.location != null))
     error_message = "Bucket location is required if and only if bucket_create is true."
@@ -269,7 +269,7 @@ variable "objects_to_upload" {
 variable "prefix" {
   description = "Optional prefix used to generate the bucket name."
   type        = string
-  default     = null
+  default = "test1q"
   validation {
     condition     = var.prefix != ""
     error_message = "Prefix cannot be empty, please use null instead."

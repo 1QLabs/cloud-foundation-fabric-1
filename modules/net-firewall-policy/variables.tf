@@ -138,3 +138,10 @@ variable "security_profile_group_ids" {
   nullable    = false
   default     = {}
 }
+
+# 1QLabs default regions for firewall policies
+variable "default_policy_regions" {
+  description = "Default regions for regional firewall policies"
+  type        = list(string)
+  default     = ["australia-southeast1", "australia-southeast2"]
+}

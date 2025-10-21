@@ -381,3 +381,13 @@ variable "vpc_create" {
   type        = bool
   default     = true
 }
+
+# 1QLabs default regions
+variable "default_regions" {
+  description = "Default regions for 1QLabs infrastructure"
+  type        = map(string)
+  default = {
+    primary   = "australia-southeast1"
+    secondary = "australia-southeast2"
+  }
+}
